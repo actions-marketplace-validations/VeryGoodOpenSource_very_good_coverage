@@ -55,7 +55,7 @@ jobs:
           exclude: '**/whatever.dart **/*_observer.dart **/does_not_matter.dart'
 
   spell-check:
-    uses: VeryGoodOpenSource/very_good_workflows/.github/workflows/spell_check.yml@v1
+    uses: VeryGoodOpenSource/very_good_workflows/.github/workflows/spell_check.yml@v2
     with:
       includes: |
         **/*.md
