@@ -34,7 +34,7 @@
   },
   "homepage": "https://github.com/VeryGoodOpenSource/very_good_coverage",
   "dependencies": {
-    "@actions/core": "^3.0.0",
+    "@actions/core": "^3.0.1",
     "lcov-parse": "^1.0.0",
     "minimatch": "^10.2.4",
     "prettier": "^3.8.1"
